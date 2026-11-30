@@ -6,47 +6,43 @@ LinkedIn: https://www.linkedin.com/in/dhanu526/
 GitHub: https://github.com/Dhanu526
 Portfolio: https://portfolio-dhanu2101.vercel.app
 
-Professional Summary
-MLOps Engineer with 1+ year of experience in Python automation and ML operations. Experienced in workflow monitoring, troubleshooting, internal tool development, and cloud-based data management.
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1+ year of experience supporting reliable ML-powered product workflows through Python automation, workflow monitoring, troubleshooting, and internal tool development.
 
-Experience
-Machine Learning Technical Operations Engineer
-Track3D | Hyderabad
-February 2025 - Present
-- Started with a three-month internship (February-April 2025); converted to a permanent role in May 2025.
-- Developed Python automation scripts to reduce manual effort and improve efficiency.
-- Built internal tools for workflow tracking and monitoring.
-- Managed workflow data and logs using AWS S3 and GCP.
-- Monitored ML workflows and performed troubleshooting to ensure successful execution.
-- Performed data validation, debugging, and workflow optimization.
-- Used Git and GitHub for version control and collaboration.
+TECHNICAL SKILLS
+Programming: Python
+Cloud and Tools: AWS S3, GCP, Docker, Kubernetes
+AI Foundations: LLM and RAG Concepts
+Core Skills: Statistics, Python Automation, ML Operations, Machine Learning, Workflow Monitoring, Internal Tool Development, Debugging and Troubleshooting
 
-Skills
-Programming: Python, Bash
-Cloud and Tools: AWS S3, GCP, Docker, Git, GitHub, Linux
-AI Foundations: Basic LLM and RAG Concepts
-Core Skills: Statistics, Python Automation, ML Operations, Basic Machine Learning, Workflow Monitoring, Internal Tool Development, Debugging and Troubleshooting
+EXPERIENCE
+Machine Learning Operations Engineer | Track3D | Hyderabad | February 2025 - Present
+- Three-month internship: February-April 2025; permanent role: May 2025 - Present.
+- Developed Python automation scripts to reduce manual effort and improve the reliability of ML-powered product workflows.
+- Built internal monitoring tools to improve workflow visibility and accelerate the identification and resolution of failures.
+- Managed workflow data, logs, and artifacts across AWS S3 and GCP for consistent execution and traceability.
+- Monitored ML workflows and troubleshot execution issues through structured debugging and workflow optimization.
+- Performed data validation and quality checks to improve the accuracy and reliability of operational outputs.
 
-Projects
+PROJECTS
 Local ChatRAG - AI Document Assistant (Personal Project)
 Tech: Python, Ollama, Llama 3.2, ChromaDB, Streamlit
-- Built a fully local RAG chatbot for querying PDFs and text documents.
-- Implemented hybrid retrieval using BM25 and vector embeddings for accurate search.
-- Built a Streamlit-based interface with conversation memory and source references.
-- Built a private AI assistant using Llama 3.2 and Ollama.
+- Purpose: Created a private assistant to query PDFs and text documents locally.
+- Implementation: Combined BM25 and vector retrieval with ChromaDB, conversation memory, source references, and a Streamlit interface using Llama 3.2 and Ollama.
+- Outcome: Delivered accurate, traceable answers while keeping document data on the local system.
 
 Geo Workflow Automation Tool (Personal Project)
 Tech: Python, Gradio, AWS S3, Plotly
-- Built a web-based tool for geo-data visualization and workflow automation.
-- Automated GeoJSON generation and dataset splitting in a Gradio tool, with AWS S3 synchronization and Plotly visualizations.
+- Purpose: Automated repetitive geospatial data processing and visualization workflows.
+- Implementation: Built a Gradio tool for GeoJSON generation, dataset splitting, AWS S3 synchronization, and interactive Plotly views.
+- Outcome: Reduced manual file handling and improved dataset inspection and sharing.
 
-Teach Me This Code - Python Visualizer & DSA Platform (Personal Project)
-Tech: JavaScript, Python AST
-- Built an offline-first platform with 300 problems across 30 topics, dynamic templates, and an in-browser editor with instant tests.
-- Engineered an AST visualizer for sandboxed execution, call stacks, heap references, stepping, short-circuit logic, and garbage collection; added 3 responsive themes, 40+ JavaScript and 30+ Python test suites, and security audits.
+Teach Me This Code: AI 3D DSA Visualizer (Personal Project)
+Tech: RAG, Hugging Face Transformers, Python AST, JavaScript
+- Purpose: Created an AI-assisted platform for visual DSA learning with verified explanations.
+- Implementation: Built RAG retrieval over an open-source DSA knowledge base and used Hugging Face transformers to analyze ASTs, explain logic, and calculate time/space complexity.
+- Implementation: Added a 3D stage with trees, stacks, hash maps, arrays, animated flow charts, live variable watches, line highlighting, and Ctrl+K search across 300+ problems.
+- Outcome: Reduced unsupported AI output and improved understanding of code execution through a secure, responsive interface.
 
-Education
-Bachelor of Technology in Computer Science
-Helapuri Institution of Technology and Science | Eluru, AP
-May 2019 - Apr 2023
-CGPA: 7.3
+EDUCATION
+Bachelor of Technology in Computer Science | Helapuri Institution of Technology and Science | Eluru, AP | May 2019 - Apr 2023 | CGPA: 7.3
