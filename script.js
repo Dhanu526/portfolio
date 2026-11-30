@@ -226,3 +226,23 @@ if (!prefersReducedMotion && allowHeavyFx && particlesCanvas && networkCanvas &&
 }
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+const resumeModal = document.getElementById('resumeModal');
+const openResumeButton = document.getElementById('openResume');
+const closeResumeButton = document.getElementById('closeResume');
+
+if (resumeModal && openResumeButton && closeResumeButton) {
+  openResumeButton.addEventListener('click', () => {
+    resumeModal.showModal();
+  });
+
+  closeResumeButton.addEventListener('click', () => {
+    resumeModal.close();
+  });
+
+  resumeModal.addEventListener('click', (event) => {
+    if (event.target === resumeModal) {
+      resumeModal.close();
+    }
+  });
+}
