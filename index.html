@@ -35,7 +35,7 @@
     </nav>
     <div class="quick-actions">
       <a class="pill pill-light" href="#contact">Start a Conversation</a>
-      <a class="pill" href="assets/Dhanunjayarao_Pujala_Resume.pdf" download>Get My Resume</a>
+      <button class="pill resume-trigger" type="button" id="openResume">Get My Resume</button>
     </div>
   </header>
 
@@ -280,6 +280,21 @@
   <footer>
     <p>© <span id="year"></span> Dhanunjayarao Pujala</p>
   </footer>
+
+  <dialog class="resume-modal" id="resumeModal" aria-labelledby="resumeTitle">
+    <div class="resume-modal-header">
+      <h2 id="resumeTitle">My Resume</h2>
+      <div class="resume-modal-actions">
+        <a class="pill" href="assets/Dhanunjayarao_Pujala_Resume.pdf" download>Download Resume</a>
+        <button class="resume-close" type="button" id="closeResume" aria-label="Close resume viewer">Close</button>
+      </div>
+    </div>
+    <iframe
+      class="resume-frame"
+      src="assets/Dhanunjayarao_Pujala_Resume.pdf"
+      title="Dhanunjayarao Pujala Resume"
+    ></iframe>
+  </dialog>
 
   <script src="script.js"></script>
 </body>

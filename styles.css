@@ -311,6 +311,7 @@ nav a:hover {
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-wrap: wrap;
 }
 
 .pill {
@@ -327,6 +328,68 @@ nav a:hover {
   color: #273142;
   background: #f3f3f1;
   border: 1px solid #d2d2cf;
+}
+
+.resume-trigger {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.resume-modal {
+  width: min(92vw, 980px);
+  height: min(90vh, 900px);
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 80px rgba(15, 28, 48, 0.35);
+  overflow: hidden;
+}
+
+.resume-modal::backdrop {
+  background: rgba(23, 29, 39, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.resume-modal-header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 1.25rem 0 1.5rem;
+  border-bottom: 1px solid #deded9;
+}
+
+.resume-modal-header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.resume-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.resume-close {
+  min-height: 44px;
+  border: 1px solid #cbcbd5;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  background: #fff;
+  color: #273142;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: inherit;
+}
+
+.resume-frame {
+  width: 100%;
+  height: calc(100% - 72px);
+  border: 0;
+  background: #ececec;
 }
 
 main {
