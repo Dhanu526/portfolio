@@ -11,6 +11,7 @@ MLOps Engineer with 1+ year of experience supporting reliable ML-powered product
 
 TECHNICAL SKILLS
 Programming: Python
+Databases and SQL: SQL
 Cloud and Tools: AWS S3, GCP, Docker, Kubernetes
 AI Foundations: LLM and RAG Concepts
 Core Skills: Statistics, Python Automation, ML Operations, Machine Learning, Workflow Monitoring, Internal Tool Development, Debugging and Troubleshooting

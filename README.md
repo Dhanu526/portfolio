@@ -1,6 +1,6 @@
 # Dhanunjayarao Pujala Portfolio
 
-Professional portfolio website for LinkedIn sharing and resume use.
+Professional portfolio website for LinkedIn sharing and resume use, highlighting MLOps and Python automation.
 
 ## Files
 
