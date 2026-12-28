@@ -72,35 +72,39 @@
       </article>
       <article class="cap-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M6 18V9M10 18V6M14 18v-4M18 18v-8"/></svg>
-        <p>Machine<br />Learning</p>
-      </article>
-      <article class="cap-card">
-        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 16v-4m4 7V7m4 12v-6m4 6V4"/></svg>
-        <p>Statistics</p>
+        <p>Machine Learning<br />&amp; Statistics</p>
       </article>
       <article class="cap-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6m-16 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
-        <p>SQL</p>
+        <p>SQL &amp;<br />MySQL</p>
+      </article>
+      <article class="cap-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7l7 5 7-5M5 17l7-5 7 5M5 7v10M19 7v10"/></svg>
+        <p>PyTorch</p>
+      </article>
+      <article class="cap-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M9 9h6v6H9z"/></svg>
+        <p>CNN &amp;<br />YOLO</p>
+      </article>
+      <article class="cap-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4zM4 7l8 4 8-4M12 11v10"/></svg>
+        <p>Grounding DINO<br />&amp; SAM 1, 2, 3</p>
       </article>
       <article class="cap-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 1 0-11.3 2.6A3.4 3.4 0 0 0 7 18z"/></svg>
-        <p>AWS S3<br />and GCP</p>
+        <p>AWS S3<br />&amp; GCP</p>
       </article>
       <article class="cap-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h4v4H3zM8 11h4v4H8zM13 11h4v4h-4zM8 6h4v4H8zM13 6h4v4h-4zM18 11h3v4h-3z"/></svg>
-        <p>Docker</p>
+        <p>Docker &amp;<br />Kubernetes</p>
       </article>
       <article class="cap-card">
-        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v12l-8 4-8-4V6zM12 6l4 2v5l-4 2-4-2V8zM12 15v3"/></svg>
-        <p>Kubernetes</p>
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-5-6-5M12 19h8"/></svg>
+        <p>Git &amp;<br />Linux</p>
       </article>
       <article class="cap-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
         <p>LLM<br />&amp; RAG</p>
-      </article>
-      <article class="cap-card">
-        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
-        <p>Debugging &<br />Optimization</p>
       </article>
     </section>
 
@@ -110,61 +114,83 @@
         <h2>Featured Projects</h2>
       </div>
       <div class="project-list">
-        <article class="project-item reveal">
-          <p class="num">01</p>
-          <h3>Local ChatRAG - AI Document Assistant</h3>
-          <p class="project-meta">Python, Ollama, Llama 3.2, ChromaDB, Streamlit</p>
-          <ul>
-            <li><strong>Purpose:</strong> Created a private assistant to query PDFs and text documents locally.</li>
-            <li><strong>Implementation:</strong> Combined BM25 and vector retrieval with ChromaDB, conversation memory, source references, and a Streamlit interface using Llama 3.2 and Ollama.</li>
-            <li><strong>Outcome:</strong> Delivered accurate, traceable answers while keeping document data on the local system.</li>
-          </ul>
-          <div class="tag-row">
-            <span>LLM</span><span>RAG</span><span>Vector DB</span><span>Hybrid Search</span>
+        <article class="project-item project-card reveal">
+          <div class="project-content">
+            <p class="num">01</p>
+            <h3>Video Anonymization Pipeline</h3>
+            <p class="project-meta">Python, PyTorch, Computer Vision, YOLOE, RetinaFace, YOLOv9, SAM 2.1, OpenCV, FFmpeg, Google Colab</p>
+            <ul>
+              <li><strong>Purpose:</strong> Automatically blur faces and license plates in 4K street videos to protect privacy.</li>
+              <li><strong>Implementation:</strong> Combined YOLOE object detection with dedicated RetinaFace (face) and YOLOv9 (license plate) models, applying SAM 2.1 segmentation for face masking.</li>
+              <li><strong>Features:</strong> Used image tiling and vehicle cropping for small objects, added object tracking to reduce blur flickering between frames, and ran on a Google Colab T4 GPU with H.264 output via OpenCV and FFmpeg.</li>
+            </ul>
+            <div class="tag-row">
+              <span>Computer Vision</span><span>PyTorch</span><span>YOLOE</span><span>RetinaFace</span><span>YOLOv9</span><span>SAM 2.1</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-link-btn" href="https://github.com/Dhanu526/Detect_Blur" target="_blank" rel="noreferrer">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.5 2.3 1 2.9.8.1-.6.3-1 .6-1.2-2.2-.2-4.5-1.1-4.5-4.8 0-1.1.4-2 .9-2.7-.1-.2-.4-1.3.1-2.6 0 0 .8-.2 2.7 1a9.1 9.1 0 0 1 5 0c1.9-1.2 2.7-1 2.7-1 .5 1.3.2 2.4.1 2.6.6.7.9 1.6.9 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
           </div>
+          <a class="project-media" href="assets/projects/video-anonymization-pipeline.jpg" target="_blank" rel="noreferrer" aria-label="Open Video Anonymization Pipeline screenshot">
+            <img src="assets/projects/video-anonymization-pipeline.jpg" alt="Video Anonymization Pipeline detecting and blurring faces and license plates on a busy street" loading="lazy" />
+          </a>
         </article>
 
-        <article class="project-item reveal">
-          <p class="num">02</p>
-          <h3>Geo Workflow Automation Tool</h3>
-          <p class="project-meta">Python, Gradio, AWS S3, Plotly</p>
-          <ul>
-            <li><strong>Purpose:</strong> Automated repetitive geospatial data processing and visualization workflows.</li>
-            <li><strong>Implementation:</strong> Built a Gradio tool for GeoJSON generation, dataset splitting, AWS S3 synchronization, and interactive Plotly views.</li>
-            <li><strong>Outcome:</strong> Reduced manual file handling and improved dataset inspection and sharing.</li>
-          </ul>
-          <div class="tag-row">
-            <span>Automation</span><span>AWS S3</span><span>Gradio</span><span>Plotly</span>
+        <article class="project-item project-card reveal">
+          <div class="project-content">
+            <p class="num">02</p>
+            <h3>Local ChatRAG - AI Document Assistant</h3>
+            <p class="project-meta">Python, Ollama, Llama 3.2, ChromaDB, Streamlit</p>
+            <ul>
+              <li><strong>Purpose:</strong> Created a private assistant to query PDFs and text documents locally.</li>
+              <li><strong>Implementation:</strong> Combined BM25 and vector retrieval with ChromaDB, conversation memory, source references, and a Streamlit interface using Llama 3.2 and Ollama.</li>
+              <li><strong>Outcome:</strong> Delivered accurate, traceable answers while keeping document data on the local system.</li>
+            </ul>
+            <div class="tag-row">
+              <span>LLM</span><span>RAG</span><span>Vector DB</span><span>Hybrid Search</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-link-btn" href="https://github.com/Dhanu526/ChatRag_app" target="_blank" rel="noreferrer">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.5 2.3 1 2.9.8.1-.6.3-1 .6-1.2-2.2-.2-4.5-1.1-4.5-4.8 0-1.1.4-2 .9-2.7-.1-.2-.4-1.3.1-2.6 0 0 .8-.2 2.7 1a9.1 9.1 0 0 1 5 0c1.9-1.2 2.7-1 2.7-1 .5 1.3.2 2.4.1 2.6.6.7.9 1.6.9 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
           </div>
+          <a class="project-media" href="assets/projects/local-chatrag.jpg" target="_blank" rel="noreferrer" aria-label="Open Local ChatRAG screenshot">
+            <img src="assets/projects/local-chatrag.jpg" alt="Local ChatRAG Streamlit interface answering a data quality query with ChromaDB vector store and sources" loading="lazy" />
+          </a>
         </article>
 
-        <article class="project-item reveal">
-          <p class="num">03</p>
-          <h3>Workflow Reliability Monitor</h3>
-          <p class="project-meta">Python, Logs, Validation Pipelines</p>
-          <p>Internal operations utility approach for tracking workflow states and spotting failure patterns early.</p>
-          <ul>
-            <li>Structured run-level checks to reduce manual troubleshooting effort.</li>
-            <li>Improved operational visibility for faster issue resolution.</li>
-          </ul>
-          <div class="tag-row">
-            <span>Monitoring</span><span>Validation</span><span>Ops</span><span>Troubleshooting</span>
+        <article class="project-item project-card reveal">
+          <div class="project-content">
+            <p class="num">03</p>
+            <h3>Teach Me This Code &mdash; Visual Code Execution, RAG Tutor &amp; DSA Academy</h3>
+            <p class="project-meta">Python, JavaScript (ES6+), SQLite, REST APIs, Gemini 2.5 Flash, TF-IDF RAG, Octen AI, Web Workers</p>
+            <ul>
+              <li><strong>Overview:</strong> Step-by-step Python execution tracer and 300-problem DSA platform with a Web Worker test judge.</li>
+              <li><strong>RAG &amp; Agents:</strong> Local TF-IDF retrieval over 300 problems paired with Gemini 2.5 Flash and a 4-agent mentor (Trace, Bug Hunter, Concept Teacher, Quiz Coach).</li>
+              <li><strong>Search &amp; Security:</strong> Octen AI search with SQLite caching (13-domain allowlist, 30-day TTL, quota cap), backend-only API keys, rate limiting, prompt filtering, and strict CSP.</li>
+            </ul>
+            <div class="tag-row">
+              <span>TF-IDF RAG</span><span>Gemini 2.5 Flash</span><span>Multi-Agent</span><span>SQLite</span><span>Web Workers</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-link-btn" href="https://github.com/Dhanu526/Teach_Me_This_code" target="_blank" rel="noreferrer">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.5 2.3 1 2.9.8.1-.6.3-1 .6-1.2-2.2-.2-4.5-1.1-4.5-4.8 0-1.1.4-2 .9-2.7-.1-.2-.4-1.3.1-2.6 0 0 .8-.2 2.7 1a9.1 9.1 0 0 1 5 0c1.9-1.2 2.7-1 2.7-1 .5 1.3.2 2.4.1 2.6.6.7.9 1.6.9 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+                View on GitHub
+              </a>
+              <a class="project-link-btn project-link-btn-live" href="https://teachmethiscode.vercel.app/app_build/index.html#dsa" target="_blank" rel="noreferrer">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+                Live Demo
+              </a>
+            </div>
           </div>
-        </article>
-
-        <article class="project-item reveal">
-          <p class="num">04</p>
-          <h3>Teach Me This Code: AI 3D DSA Visualizer</h3>
-          <p class="project-meta">RAG, Hugging Face Transformers, Python AST, JavaScript</p>
-          <ul>
-            <li><strong>Purpose:</strong> Created an AI-assisted platform for visual DSA learning with verified explanations.</li>
-            <li><strong>Implementation:</strong> Built RAG retrieval over an open-source DSA knowledge base and used Hugging Face transformers to analyze ASTs, explain logic, and calculate time/space complexity.</li>
-            <li><strong>Implementation:</strong> Added a 3D stage with trees, stacks, hash maps, arrays, animated flow charts, live variable watches, line highlighting, and Ctrl+K search across 300+ problems.</li>
-            <li><strong>Outcome:</strong> Reduced unsupported AI output and improved understanding of code execution through a secure, responsive interface.</li>
-          </ul>
-          <div class="tag-row">
-            <span>RAG</span><span>Transformers</span><span>Python AST</span><span>3D Visualizer</span><span>Secure API</span>
-          </div>
+          <a class="project-media" href="assets/projects/teach-me-this-code.jpg" target="_blank" rel="noreferrer" aria-label="Open Teach Me This Code screenshot">
+            <img src="assets/projects/teach-me-this-code.jpg" alt="Teach Me This Code visual execution tracer, RAG tutor, and 300-problem DSA academy" loading="lazy" />
+          </a>
         </article>
       </div>
     </section>
@@ -181,11 +207,19 @@
         </article>
         <article class="skill-card reveal">
           <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6m-16 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Databases</h3>
-          <p>SQL</p>
+          <p>SQL, MySQL</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7l7 5 7-5M5 17l7-5 7 5M5 7v10M19 7v10"/></svg>ML Frameworks</h3>
+          <p>PyTorch</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M9 9h6v6H9z"/></svg>Computer Vision</h3>
+          <p>CNN (Convolutional Neural Network), YOLO, Grounding DINO, SAM 1, 2, 3 (Segment Anything Model)</p>
         </article>
         <article class="skill-card reveal">
           <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 1 0-11.3 2.6A3.4 3.4 0 0 0 7 18z"/></svg>Cloud and Tools</h3>
-          <p>AWS S3, GCP, Docker, Kubernetes</p>
+          <p>AWS S3, GCP, Docker, Kubernetes, Git, Linux</p>
         </article>
         <article class="skill-card reveal">
           <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14M8 7v10M16 7v10"/></svg>Operations</h3>
@@ -197,7 +231,7 @@
         </article>
         <article class="skill-card reveal">
           <h3><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>AI Foundations</h3>
-          <p>LLM and RAG Concepts</p>
+          <p>LLM and RAG (Retrieval-Augmented Generation)</p>
         </article>
       </div>
     </section>
@@ -212,7 +246,7 @@
           <p class="when">Feb 2025 - Present</p>
           <h3>Machine Learning Operations Engineer</h3>
           <p class="where">Track3D, Hyderabad</p>
-          <p>Supporting ML-powered product workflows; started with a three-month internship (Feb-Apr 2025) and converted to a permanent role in May 2025.</p>
+          <p>Supporting ML-powered product workflows; started with a four-month internship (Feb-May 2025) and converted to a permanent role in Jun 2025.</p>
           <ul>
             <li>Developed Python automation scripts to reduce manual effort and improve the reliability of ML-powered product workflows.</li>
             <li>Built internal monitoring tools to improve workflow visibility and accelerate the identification and resolution of failures.</li>
