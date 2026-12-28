@@ -1,49 +1,45 @@
 DHANUNJAYARAO PUJALA
-Hyderabad, Telangana
-Phone: +91 7569601118
-Email: pujaladhanu@gmail.com
-LinkedIn: https://www.linkedin.com/in/dhanu526/
-GitHub: https://github.com/Dhanu526
-Portfolio: https://portfolio-dhanu2101.vercel.app
+Hyderabad, Telangana | +91 7569601118 | pujaladhanu@gmail.com
+https://www.linkedin.com/in/dhanu526/ | github.com/Dhanu526 | portfolio-dhanu2101.vercel.app
 
 PROFESSIONAL SUMMARY
-MLOps Engineer with 1+ year of experience supporting reliable ML-powered product workflows through Python automation, workflow monitoring, troubleshooting, and internal tool development.
+MLOps Engineer with 1 year 6 months of permanent experience following a four-month internship. Experienced in Python automation, ML workflow monitoring and validation, troubleshooting, and internal tool development across AWS S3 and GCP, with foundational skills in PyTorch, computer vision, and RAG systems.
 
 TECHNICAL SKILLS
-Programming: Python
-Databases and SQL: SQL
-Cloud and Tools: AWS S3, GCP, Docker, Kubernetes
-AI Foundations: LLM and RAG Concepts
-Core Skills: Statistics, Python Automation, ML Operations, Machine Learning, Workflow Monitoring, Internal Tool Development, Debugging and Troubleshooting
+Programming & ML: Python, PyTorch, Machine Learning
+Computer Vision: CNN (Convolutional Neural Network), YOLO, Grounding DINO, SAM 1, 2, 3 (Segment Anything Model)
+Databases: SQL, MySQL
+Cloud, DevOps & Tools: AWS S3, GCP, Docker, Kubernetes, Git, Linux
+AI & LLMs: LLM, RAG (Retrieval-Augmented Generation)
+Core Skills: Statistics, Python Automation, Workflow Monitoring, Data Validation, Debugging, Troubleshooting, Internal Tools
 
 EXPERIENCE
-Machine Learning Operations Engineer | Track3D | Hyderabad | February 2025 - Present
-- Three-month internship: February-April 2025; permanent role: May 2025 - Present.
-- Developed Python automation scripts to reduce manual effort and improve the reliability of ML-powered product workflows.
-- Built internal monitoring tools to improve workflow visibility and accelerate the identification and resolution of failures.
-- Managed workflow data, logs, and artifacts across AWS S3 and GCP for consistent execution and traceability.
-- Monitored ML workflows and troubleshot execution issues through structured debugging and workflow optimization.
-- Performed data validation and quality checks to improve the accuracy and reliability of operational outputs.
+Machine Learning Operations Engineer | Feb 2025 - Present
+Track3D | Hyderabad | Four-month internship: Feb-May 2025; Permanent role: Jun 2025 - Present
+- Automated ML-powered workflows with Python, reducing manual effort and improving reliability.
+- Built internal monitoring tools that improved workflow visibility and accelerated failure identification and resolution.
+- Managed workflow data, logs, and artifacts in AWS S3 and GCP to support consistent execution and traceability.
+- Monitored ML execution, debugged failures, and optimized workflows through structured troubleshooting.
+- Validated data and operational outputs to improve accuracy and reliability.
 
 PROJECTS
-Local ChatRAG - AI Document Assistant (Personal Project)
-Tech: Python, Ollama, Llama 3.2, ChromaDB, Streamlit
-- Purpose: Created a private assistant to query PDFs and text documents locally.
-- Implementation: Combined BM25 and vector retrieval with ChromaDB, conversation memory, source references, and a Streamlit interface using Llama 3.2 and Ollama.
-- Outcome: Delivered accurate, traceable answers while keeping document data on the local system.
+Video Anonymization Pipeline | github.com/Dhanu526/Detect_Blur
+Python, PyTorch, Computer Vision, YOLOE, RetinaFace, YOLOv9, SAM 2.1, OpenCV, FFmpeg, Google Colab
+- Built a Python computer vision pipeline to blur faces and license plates in 4K street videos for privacy.
+- Combined YOLOE with RetinaFace (faces) and YOLOv9 (license plates), using SAM 2.1 segmentation for face masking.
+- Applied image tiling and vehicle cropping for small objects, added tracking to reduce blur flickering, and ran on a Google Colab T4 GPU with H.264 output via OpenCV and FFmpeg.
 
-Geo Workflow Automation Tool (Personal Project)
-Tech: Python, Gradio, AWS S3, Plotly
-- Purpose: Automated repetitive geospatial data processing and visualization workflows.
-- Implementation: Built a Gradio tool for GeoJSON generation, dataset splitting, AWS S3 synchronization, and interactive Plotly views.
-- Outcome: Reduced manual file handling and improved dataset inspection and sharing.
+Local ChatRAG - AI Document Assistant | github.com/Dhanu526/ChatRag_app
+Python, Ollama, Llama 3.2, ChromaDB, Streamlit
+- Built a private PDF and text assistant using BM25 and ChromaDB hybrid retrieval, conversation memory, cited sources, Streamlit, and Llama 3.2/Ollama.
+- Delivered accurate, traceable answers while keeping all document data on the local system.
 
-Teach Me This Code: AI 3D DSA Visualizer (Personal Project)
-Tech: RAG, Hugging Face Transformers, Python AST, JavaScript
-- Purpose: Created an AI-assisted platform for visual DSA learning with verified explanations.
-- Implementation: Built RAG retrieval over an open-source DSA knowledge base and used Hugging Face transformers to analyze ASTs, explain logic, and calculate time/space complexity.
-- Implementation: Added a 3D stage with trees, stacks, hash maps, arrays, animated flow charts, live variable watches, line highlighting, and Ctrl+K search across 300+ problems.
-- Outcome: Reduced unsupported AI output and improved understanding of code execution through a secure, responsive interface.
+Teach Me This Code - Python Visualizer, RAG Tutor & DSA Platform | github.com/Dhanu526/Teach_Me_This_code | teachmethiscode.vercel.app/app_build/index.html#dsa
+Python, JavaScript (ES6+), SQLite, REST APIs, Gemini 2.5 Flash, TF-IDF RAG, Octen AI, Web Workers
+- Built a step-by-step Python visualizer (AST + multiprocessing trace) and 300-problem DSA workspace with a Web Worker test judge.
+- Implemented a TF-IDF RAG tutor with Gemini 2.5 Flash and a 4-agent mentor pipeline (Trace, Bug Hunter, Concept Teacher, Quiz Coach).
+- Added Octen AI search with SQLite caching (30-day TTL, 13-domain allowlist, quota caps) and server-side security (rate limiting, prompt filtering, CSP).
 
 EDUCATION
-Bachelor of Technology in Computer Science | Helapuri Institution of Technology and Science | Eluru, AP | May 2019 - Apr 2023 | CGPA: 7.3
+Bachelor of Technology in Computer Science | May 2019 - Apr 2023
+Helapuri Institution of Technology and Science, Eluru, AP | CGPA: 7.3

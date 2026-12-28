@@ -507,7 +507,7 @@ main {
   margin-top: 1rem;
   margin-bottom: 1.8rem;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.8rem;
 }
 
@@ -583,6 +583,93 @@ main {
   background: linear-gradient(120deg, transparent 25%, rgba(255, 255, 255, 0.28) 45%, transparent 62%);
   transform: translateX(-130%);
   transition: transform 0.8s ease;
+  pointer-events: none;
+}
+
+.project-item > * {
+  position: relative;
+  z-index: 1;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.project-media {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #cfd5de;
+  background: #10141c;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.14);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-media:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(17, 24, 39, 0.2);
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.35s ease;
+}
+
+.project-media:hover img {
+  transform: scale(1.02);
+}
+
+.project-actions {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.project-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  background: #11161f;
+  color: #f7f9fc;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.project-link-btn:hover {
+  background: #ff6a00;
+  transform: translateY(-1px);
+}
+
+.project-link-btn-live {
+  background: #fffcf6;
+  color: #11161f;
+  border: 1.5px solid #11161f;
+}
+
+.project-link-btn-live:hover {
+  background: #ff6a00;
+  border-color: #ff6a00;
+  color: #f7f9fc;
+}
+
+.link-icon {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .project-item:hover::after {
@@ -942,6 +1029,7 @@ footer {
     width: min(100%, 310px);
   }
 
+  .project-card,
   .skills-grid,
   .contact-grid {
     grid-template-columns: 1fr;
