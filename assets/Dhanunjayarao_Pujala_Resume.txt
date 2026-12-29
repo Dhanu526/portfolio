@@ -3,42 +3,44 @@ Hyderabad, Telangana | +91 7569601118 | pujaladhanu@gmail.com
 https://www.linkedin.com/in/dhanu526/ | github.com/Dhanu526 | portfolio-dhanu2101.vercel.app
 
 PROFESSIONAL SUMMARY
-MLOps Engineer with 1 year 6 months of permanent experience following a four-month internship. Experienced in Python automation, ML workflow monitoring and validation, troubleshooting, and internal tool development across AWS S3 and GCP, with foundational skills in PyTorch, computer vision, and RAG systems.
+MLOps Engineer with 1.5+ years of experience (plus a 4-month internship) in ML workflow monitoring, data validation, and internal tooling across AWS S3, GCP, Docker, and Linux. Built internal tools that reduced manual effort by 80% and object-filtering workflows (e.g., people, helmets) enabling 90% well-structured point clouds for cleaner 3D reconstruction. Hands-on with computer vision and Generative AI - developing detection, segmentation, and RAG pipelines using PyTorch, YOLO, Grounding DINO, SAM, and LLMs.
 
 TECHNICAL SKILLS
-Programming & ML: Python, PyTorch, Machine Learning
+Programming & ML: Python, FastAPI, PyTorch, Machine Learning
 Computer Vision: CNN (Convolutional Neural Network), YOLO, Grounding DINO, SAM 1, 2, 3 (Segment Anything Model)
 Databases: SQL, MySQL
 Cloud, DevOps & Tools: AWS S3, GCP, Docker, Kubernetes, Git, Linux
-AI & LLMs: LLM, RAG (Retrieval-Augmented Generation)
-Core Skills: Statistics, Python Automation, Workflow Monitoring, Data Validation, Debugging, Troubleshooting, Internal Tools
+AI & LLMs: LLM, RAG (Retrieval-Augmented Generation), Transformers
+Core Skills: Python Automation, Workflow Monitoring, Data Validation, Debugging, Troubleshooting, Internal Tools
 
 EXPERIENCE
 Machine Learning Operations Engineer | Feb 2025 - Present
 Track3D | Hyderabad | Four-month internship: Feb-May 2025; Permanent role: Jun 2025 - Present
-- Automated ML-powered workflows with Python, reducing manual effort and improving reliability.
-- Built internal monitoring tools that improved workflow visibility and accelerated failure identification and resolution.
-- Managed workflow data, logs, and artifacts in AWS S3 and GCP to support consistent execution and traceability.
-- Monitored ML execution, debugged failures, and optimized workflows through structured troubleshooting.
-- Validated data and operational outputs to improve accuracy and reliability.
+- Built internal Python automation and monitoring tools, cutting manual operational effort by 80% and improving workflow visibility.
+- Filtered recurring unwanted objects (e.g., people, helmets) across video frames, yielding 90% well-structured point clouds for cleaner 3D reconstruction, aiding downstream auto-registration.
+- Performed image detection with YOLO and Grounding DINO, automating sensitive-data blurring via SAM.
+- Managed ML workflow data, logs, and artifacts across AWS S3, GCP, Docker, and Linux environments to ensure consistent execution and traceability.
+- Monitored production ML pipelines, debugged execution failures, and optimized workflows through structured troubleshooting and quality checks.
+- Handled urgent data deliveries by adjusting pipeline parameters and executing rapid reruns for on-time delivery.
 
 PROJECTS
 Video Anonymization Pipeline | github.com/Dhanu526/Detect_Blur
 Python, PyTorch, Computer Vision, YOLOE, RetinaFace, YOLOv9, SAM 2.1, OpenCV, FFmpeg, Google Colab
-- Built a Python computer vision pipeline to blur faces and license plates in 4K street videos for privacy.
-- Combined YOLOE with RetinaFace (faces) and YOLOv9 (license plates), using SAM 2.1 segmentation for face masking.
-- Applied image tiling and vehicle cropping for small objects, added tracking to reduce blur flickering, and ran on a Google Colab T4 GPU with H.264 output via OpenCV and FFmpeg.
+- Built a 4K video anonymization pipeline using YOLOE, RetinaFace, YOLOv9, and SAM 2.1 to blur faces and license plates.
+- Applied tiling, vehicle cropping, and tracking to cut flicker; exported H.264 video via OpenCV/FFmpeg on a Colab T4 GPU.
 
 Local ChatRAG - AI Document Assistant | github.com/Dhanu526/ChatRag_app
 Python, Ollama, Llama 3.2, ChromaDB, Streamlit
-- Built a private PDF and text assistant using BM25 and ChromaDB hybrid retrieval, conversation memory, cited sources, Streamlit, and Llama 3.2/Ollama.
-- Delivered accurate, traceable answers while keeping all document data on the local system.
+- Built a local PDF/text RAG assistant using BM25 + ChromaDB hybrid search, conversation memory, and cited sources.
+- Delivered private, traceable answers through a Streamlit interface powered by Llama 3.2 and Ollama.
 
 Teach Me This Code - Python Visualizer, RAG Tutor & DSA Platform | github.com/Dhanu526/Teach_Me_This_code | teachmethiscode.vercel.app/app_build/index.html#dsa
 Python, JavaScript (ES6+), SQLite, REST APIs, Gemini 2.5 Flash, TF-IDF RAG, Octen AI, Web Workers
-- Built a step-by-step Python visualizer (AST + multiprocessing trace) and 300-problem DSA workspace with a Web Worker test judge.
-- Implemented a TF-IDF RAG tutor with Gemini 2.5 Flash and a 4-agent mentor pipeline (Trace, Bug Hunter, Concept Teacher, Quiz Coach).
-- Added Octen AI search with SQLite caching (30-day TTL, 13-domain allowlist, quota caps) and server-side security (rate limiting, prompt filtering, CSP).
+- Built a Python AST execution visualizer, 300-problem DSA judge, and TF-IDF RAG tutor with Gemini 2.5 Flash and a 4-agent mentor.
+- Integrated Octen AI search with SQLite caching (30-day TTL, 13-domain allowlist, quota cap) and server-side security (rate limiting, CSP).
+
+CERTIFICATIONS & ACHIEVEMENTS
+- Quarterly Excellent Performance Certificate | Track3D - Recognized for sustaining reliable ML-powered workflow operations.
 
 EDUCATION
 Bachelor of Technology in Computer Science | May 2019 - Apr 2023
