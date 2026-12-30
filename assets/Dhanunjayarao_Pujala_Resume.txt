@@ -3,7 +3,7 @@ Hyderabad, Telangana | +91 7569601118 | pujaladhanu@gmail.com
 https://www.linkedin.com/in/dhanu526/ | github.com/Dhanu526 | portfolio-dhanu2101.vercel.app
 
 PROFESSIONAL SUMMARY
-MLOps Engineer with 1.5+ years of experience (plus a 4-month internship) in ML workflow monitoring, data validation, and internal tooling across AWS S3, GCP, Docker, and Linux. Built internal tools that reduced manual effort by 80% and object-filtering workflows (e.g., people, helmets) enabling 90% well-structured point clouds for cleaner 3D reconstruction. Hands-on with computer vision and Generative AI - developing detection, segmentation, and RAG pipelines using PyTorch, YOLO, Grounding DINO, SAM, and LLMs.
+MLOps Engineer with 1.5+ years of experience in developing, optimizing, and deploying production-grade Machine Learning and Computer Vision pipelines. Experienced in object detection, image segmentation, and model monitoring. Built automation tools that reduced manual effort by 80% and implemented object-filtering pipelines to improve 3D reconstruction quality. Skilled in PyTorch, YOLO, Grounding DINO, SAM, Transformers, and Generative AI (LLMs, RAG), with proficiency in Python, FastAPI, Docker, AWS S3, GCP, and Linux.
 
 TECHNICAL SKILLS
 Programming & ML: Python, FastAPI, PyTorch, Machine Learning
@@ -15,7 +15,7 @@ Core Skills: Python Automation, Workflow Monitoring, Data Validation, Debugging,
 
 EXPERIENCE
 Machine Learning Operations Engineer | Feb 2025 - Present
-Track3D | Hyderabad | Four-month internship: Feb-May 2025; Permanent role: Jun 2025 - Present
+Track3D | Hyderabad | 4-month internship: Feb-May 2025; Full-time experience: Jun 2025 - Present
 - Built internal Python automation and monitoring tools, cutting manual operational effort by 80% and improving workflow visibility.
 - Filtered recurring unwanted objects (e.g., people, helmets) across video frames, yielding 90% well-structured point clouds for cleaner 3D reconstruction, aiding downstream auto-registration.
 - Performed image detection with YOLO and Grounding DINO, automating sensitive-data blurring via SAM.
